@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Search Engine</title>
+        <base target="_blank">
+        <style>
+            #site {
+                width:100%;
+                height:100vh;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Search Engine</h1>
+        <p>A search engine. There is more info <a href="about.html">here</a>.</p>
+        <label>url: <input id="url"></label><button onclick="search()">Search</button>
+        <iframe id="site" src></iframe>
+        <script>
+            function search() {
+                let url = new URL(document.getElementById('url').value);
+                document.getElementById('site').src =  url
+            }
+        </script>
+    </body>
+</html>
